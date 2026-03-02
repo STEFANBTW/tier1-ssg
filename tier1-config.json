@@ -1,0 +1,46 @@
+{
+    "brand_identity": {
+        "colors": {
+            "primary": "#050505",
+            "secondary": "#ffffff",
+            "background_light": "#f9fafb",
+            "background_dark": "#111827",
+            "text_light": "#1f2937",
+            "text_dark": "#f9fafb"
+        },
+        "typography": {
+            "google_font_primary": "Inter",
+            "google_font_secondary": "Playfair Display"
+        },
+        "seo_metadata": {
+            "site_title": "Premium Tier 1 Digital Identity",
+            "site_description": "We build fast, secure, and beautiful digital experiences.",
+            "open_graph_image_url": "https://example.com/og-image.jpg"
+        }
+    },
+    "business_logic": {
+        "company_details": {
+            "name": "Acme Corp",
+            "phone_number": "+2348000000000",
+            "email_address": "hello@acmecorp.com",
+            "whatsapp_number": "+2348000000000",
+            "physical_address": "123 Business Avenue, Tech Hub"
+        },
+        "service_offerings": [
+            {
+                "title": "Strategy & Consulting",
+                "description": "Aligning your digital presence with your business goals.",
+                "icon_name": "chart",
+                "price_estimate": "$1000+"
+            }
+        ],
+        "social_links": {
+            "instagram": "https://instagram.com/acmecorp",
+            "twitter": "https://twitter.com/acmecorp",
+            "linkedin": "https://linkedin.com/company/acmecorp"
+        }
+    },
+    "external_endpoints": {
+        "formspree_url": "https://formspree.io/f/placeholder"
+    }
+}
