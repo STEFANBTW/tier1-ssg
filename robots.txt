@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://domain-placeholder.com
+
+# Sitemaps
+Sitemap: https://domain-placeholder.com/sitemap.xml
